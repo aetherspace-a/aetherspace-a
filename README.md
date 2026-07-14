@@ -1,7 +1,5 @@
 # Aether
 
-> Premium GitHub Profile (Green Theme)
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:065F46,30:059669,70:10B981,100:34D399&text=Aether&fontColor=ffffff&fontSize=58"/>
